@@ -199,15 +199,15 @@
   resolved "https://registry.yarnpkg.com/@eslint/js/-/js-8.57.1.tgz#de633db3ec2ef6a3c89e2f19038063e8a122e2c2"
   integrity sha512-d9zaMRSTIKDLhctzH12MtXvJKSSUhaHcjV+2Z+GK+EEY7XKpP5yR4x+N3TAcHTcu963nIr+TMcCb4DBCYX1z6Q==
 
-"@fast-csv/format@5.0.8":
-  version "5.0.8"
-  resolved "https://registry.yarnpkg.com/@fast-csv/format/-/format-5.0.8.tgz#a9060bf1122220f7dd66300c177e32d329e1a548"
-  integrity sha512-ipZW+PF3T/28gpHMkgy1j24aQO3ZHCai5LzxotrECw7csd0+6GAA24q7zS6fqeQMzHsCNDyzAE1AdXodqn5Gzw==
+"@fast-csv/format@5.1.2":
+  version "5.1.2"
+  resolved "https://registry.yarnpkg.com/@fast-csv/format/-/format-5.1.2.tgz#e2baac486e9ec43272c3bb745660368d6ab31490"
+  integrity sha512-EFs7etLOtyxdvDGrC0lZz209oRgD+PgRBM/MEj35c9UOAcQ0mhGZH5YYyavVNLu/BHKTydtxpLyG70oKKrtNqQ==
 
-"@fast-csv/parse@5.0.8":
-  version "5.0.8"
-  resolved "https://registry.yarnpkg.com/@fast-csv/parse/-/parse-5.0.8.tgz#2908f10500d5fe7daf0e15227153b52e39cd165e"
-  integrity sha512-i2R1TWa2tgRn9YEsNplzdCv0z8J1O85nUIqPdAQtQOheZ+Pw/3AhekI27Yp095r7qSJK0l8KwphK8WzB3aCtog==
+"@fast-csv/parse@5.1.3":
+  version "5.1.3"
+  resolved "https://registry.yarnpkg.com/@fast-csv/parse/-/parse-5.1.3.tgz#4c483b7e8f6962baae49edb965db547880d59a56"
+  integrity sha512-axfJZ/IvYjO/pJErPTM80f9fEeyuwrIV9KuI7A6crWLPJWiDOR2Se5Lg6ggSok3VEaPCyY6FQHPH7lDN9lwoyQ==
 
 "@humanwhocodes/config-array@^0.13.0":
   version "0.13.0"
@@ -1373,12 +1373,12 @@ esutils@^2.0.2:
   integrity sha512-kVscqXk4OCp68SZ0dkgEKVi6/8ij300KBWTJq32P/dYeWTSwK41WyTxalN1eRmA5Z9UU/LX9D7FWSmV9SAYx6g==
 
 fast-csv@^5.0.0:
-  version "5.0.8"
-  resolved "https://registry.yarnpkg.com/fast-csv/-/fast-csv-5.0.8.tgz#3312ab77de8e567187a987efc2555157fd5aa5c6"
-  integrity sha512-t4rZ2aIpthLq8gnwY9N28CdWZcH0KUDBNL2R5BcdDUdks0uCD8dSHT3IMQq1LAwucASGfQ36TR3P5AZ7AWsCDQ==
+  version "5.1.3"
+  resolved "https://registry.yarnpkg.com/fast-csv/-/fast-csv-5.1.3.tgz#1ff611dcdac36150f0135b320c9249d99f59c4ce"
+  integrity sha512-u93s38sT2EAvesIqobqMVJNRHU2ImEGjeVmahOBJX+ca8iyAe84cDJ+JNZ4kDrIPocQotc2L3BHSG6wVK3Y0FQ==
   dependencies:
-    "@fast-csv/format" "5.0.8"
-    "@fast-csv/parse" "5.0.8"
+    "@fast-csv/format" "5.1.2"
+    "@fast-csv/parse" "5.1.3"
 
 fast-deep-equal@^3.1.1, fast-deep-equal@^3.1.3:
   version "3.1.3"
